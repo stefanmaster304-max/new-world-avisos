@@ -1,0 +1,22 @@
+# Mensagens do servidor de avisos do New World.
+# Edite este arquivo com qualquer editor de texto, ou use o script
+# editar_mensagens.py (menu numerado, feito para leitor de tela).
+# Ao salvar, o servidor percebe a mudança em poucos segundos, sobe a
+# revisão e republica o JSON de avisos que o jogo consulta.
+# Linhas começando com # são comentários e são ignoradas.
+
+[mensagem_do_dia]
+# Esta é a mensagem do dia: uma única mensagem, mostrada ao jogador
+# quando ele entra no mundo. Pode ocupar mais de uma linha; as linhas
+# são juntadas com espaço numa mensagem só.
+Bem-vindo ao New World, versão beta pública 0.1.0! Este mundo perigoso está apenas começando: explore, sobreviva e conte para a gente qualquer erro que encontrar. Bom jogo!
+
+[automaticas]
+# Mensagens automáticas: uma por linha. O jogo mostra uma delas a
+# cada 10 a 15 minutos, sorteando entre as linhas abaixo.
+# Para adicionar, escreva uma linha nova. Para remover, apague a linha.
+Welcome to the dangerous world! Enjoy yourself!
+Stay alert! Danger is lurking in every area you can imagine.
+Freedom technology!
+This game is a test!
+Kill animals, but be careful not to finish your work and then have them kill you!
