@@ -1,0 +1,61 @@
+{
+ "revision": 6,
+ "updated_at": "2026-12-18T20:00:39-03:00",
+ "motd": "Bem-vindo ao New World, versão beta pública 0.1.0! Este mundo perigoso está apenas começando: explore, sobreviva e conte para a gente qualquer erro que encontrar. Bom jogo!",
+ "broadcasts": [
+  "Welcome to the dangerous world! Enjoy yourself!",
+  "Stay alert! Danger is lurking in every area you can imagine.",
+  "Freedom technology!",
+  "This game is a test!",
+  "Kill animals, but be careful not to finish your work and then have them kill you!"
+ ],
+ "updates": {
+  "game": {
+   "md5": "",
+   "size": 0,
+   "url": "",
+   "version": "0.1.0"
+  },
+  "sounds": {
+   "extracted_size": 2662321628,
+   "md5": "338c0d8e382bec501fe76706313b7d23",
+   "patch_md5": "9bf1bf9cf230e819c7662a50111ed9d6",
+   "patch_size": 3391636,
+   "patch_url": "https://drive.usercontent.google.com/download?id=1neE3AOf_O1dNItWmegSEEPyw8xfz-3_M&export=download&confirm=t",
+   "size": 2663541596,
+   "url": "https://drive.usercontent.google.com/download?id=1VD2ojSTfe8EYV7bF6LYavtAxvfO6C68O&export=download&confirm=t",
+   "version": "1.0.5"
+  },
+  "content": {
+   "md5": "",
+   "size": 0,
+   "target_file": "contents.dat",
+   "url": "",
+   "version": "1.0.0"
+  },
+  "maps": {
+   "md5": "",
+   "size": 0,
+   "url": "",
+   "version": "1.0.0"
+  },
+  "libraries": {
+   "files": [
+    {
+     "md5": "53ffbe608ee23231f326c6ab9e6438da",
+     "name": "nvgt_phonon.dll",
+     "size": 6891008,
+     "url": "https://drive.usercontent.google.com/download?id=1nFZ_bagGgFlg0GT4D7bexDgGSjj4fw7s&export=download&confirm=t"
+    },
+    {
+     "md5": "c4648771b77b264d7290f630940089b8",
+     "name": "map_system.dll",
+     "size": 369664,
+     "url": "https://drive.usercontent.google.com/download?id=1GHoL8sVSXTDP5JT6OuXch4AcPgJVcIbi&export=download&confirm=t"
+    }
+   ],
+   "libraries_commit": "",
+   "version": "2.0.0"
+  }
+ }
+}
